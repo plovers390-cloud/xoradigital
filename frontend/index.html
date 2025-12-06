@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xora Digital Agency</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="/images/logoxorra.png">
+</head>
+
+<body>
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+    <nav>
+        <div class="logo">
+            <img src="/images/logoxora.png" alt="Logo" srcset="">
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="/frontend/login.html" class="login-btn">LOGIN</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="decorative-circle circle-left"></div>
+        <div class="decorative-circle circle-right"></div>
+
+        <h1>INNOVATIVE</h1>
+        <h2>DIGITAL DESIGN & WEB DEVELOPMENT AGENCY</h2>
+
+        <p class="subtitle">Xora Digital Agency is a professional web development & design agency dedicated to building
+            modern,
+            scalable and high-performance digital experiences for businesses of all sizes.</p>
+
+        <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">
+            Get in touch
+        </button>
+
+    </section>
+
+    <section class="services" id="services">
+        <h3>SERVICES</h3>
+        <div class="services-grid">
+
+            <!-- Web Development -->
+            <div class="service-card" onclick="openService('webdev')" data-service="Web Development">
+                <div class="service-icon"><i class="fa-solid fa-laptop"></i></div>
+                <h4>Web Development</h4>
+                <p>High-performance, secure, and scalable websites built using industry-leading technologies.</p>
+            </div>
+
+            <!-- Web Design -->
+            <div class="service-card" onclick="openService('webdesign')" data-service="Web Design">
+                <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+                <h4>Web Design</h4>
+                <p>Modern, responsive and visually appealing UI/UX designs tailored to your brand identity.</p>
+            </div>
+
+            <!-- Landing Pages -->
+            <div class="service-card" onclick="openService('chatBot')" data-service="Chatbot Integration">
+                <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+                <h4>Chatbot Integration</h4>
+                <p>AI-powered chatbot solutions that improve customer engagement and streamline support.</p>
+            </div>
+
+            <!-- Website Redesign -->
+            <div class="service-card" onclick="openService('redesign')" data-service="Website Redesign">
+                <div class="service-icon"><i class="fa-solid fa-wrench"></i></div>
+                <h4>Website Redesign</h4>
+                <p>Transform outdated websites into modern and user-friendly digital platforms.</p>
+            </div>
+
+            <!-- E-commerce -->
+            <div class="service-card" onclick="openService('ecom')" data-service="E-commerce Website">
+                <div class="service-icon"><i class="fa-solid fa-shop"></i></div>
+                <h4>E-commerce Websites</h4>
+                <p>Full-featured online stores with secure payment integration and smooth user experience.</p>
+            </div>
+
+            <!-- Maintenance -->
+            <div class="service-card" onclick="openService('maintenance')" data-service="Maintenance & Support">
+                <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+                <h4>Maintenance & Support</h4>
+                <p>Reliable website maintenance, security updates and long-term technical support.</p>
+            </div>
+            <div class="service-card" onclick="openService('seo')" data-service="SEO Optimization">
+                <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                <h4>SEO</h4>
+                <p>Strategic SEO solutions designed to boost visibility, ranking, and organic traffic.</p>
+            </div>
+            <div class="service-card" onclick="openService('hosting')" data-service="Hosting & Deployment">
+                <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <h4>Hosting & Deployment </h4>
+                <p>Professional hosting setup, domain configuration and complete deployment assistance.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE DETAILS POPUP -->
+    <div id="serviceModal" class="service-modal">
+        <div class="service-modal-content">
+            <span class="service-close" onclick="closeService()">&times;</span>
+            <h2 id="serviceTitle"></h2>
+            <p id="serviceDescription"></p>
+            <button id="serviceStartBtn" class="service-start-btn">Get Started</button>
+        </div>
+    </div>
+
+
+    <section class="projects" id="projects">
+        <h3>FEATURED PROJECTS</h3>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="/images/corporate.jpeg" alt="Corporate Website">
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Web Design</span>
+                    <h4>Restaurant</h4>
+                    <p>Designed a modern Restaurant site focusing on trust and brand authority.</p>
+                    <a href="https://resturant-lazy-coders-projects-0adb308c.vercel.app/" target="_blank"
+                        class="demo-btn">Live Demo</a>
+                </div>
+            </div>
+
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="/images/shop.jpeg" alt="E-commerce Website">
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">E-commerce</span>
+                    <h4>Fashion Store</h4>
+                    <p>A complete e-commerce solution featuring product filtering, wishlist, cart, and secured checkout.
+                    </p>
+                    <a href="https://fashion-eight-lemon.vercel.app/" target="_blank" class="demo-btn">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="/images/mob.jpeg" alt="Mobile App">
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Web App</span>
+                    <h4>Fitness Tracker</h4>
+                    <p>A responsive fitness tracking web application offering workout plans, progress insights and
+                        performance analytics.
+                    </p>
+                    <a href="https://fittrack-pi.vercel.app/" target="_blank" class="demo-btn">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="/images/sm_logo.png" alt="landing Page">
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Discord Esports Bot</span>
+                    <h4>ScrimX Esports Bot</h4>
+                    <p>ScrimX • The Ultimate Esports Bot, Organize Scrims/Tournaments effortlessly. Made to Empower
+                        Gaming Communities.</p>
+                    <a href="https://www.scrimx.xyz/" target="_blank" class="demo-btn">Live Demo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="/images/port.png" alt="Tech Page">
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">portfolio</span>
+                    <h4>Portfolio</h4>
+                    <p>A developer portfolio featuring real-world projects, modern UI components, and dynamic sections.
+                        Built to demonstrate technical expertise and professional capabilities.</p>
+                    <a href="https://adityaportfolio-delta-ecru.vercel.app/" target="_blank" class="demo-btn">Live
+                        Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h3>ABOUT US</h3>
+                <p>Xora Digital Agency is a professional web development and digital design company delivering
+                    high-quality, secure and
+                    scalable online solutions. We help businesses establish a strong digital presence through modern
+                    design and robust technology.</p>
+
+                <h3>Our Approach</h3>
+                <p>We focus on understanding client goals deeply and transforming their ideas into powerful digital
+                    experiences. Every project is crafted with precision — from clean, optimized code to user-centered
+                    UI/UX design.</p>
+
+                <h3>Why Choose Us</h3>
+                <p>With a dedicated team led by industry professionals, Xora Digital Agency aims to build long-term
+                    partnerships,
+                    provide reliable support, and deliver solutions that drive real business growth.</p>
+            </div>
+
+            <div class="skills">
+                <h4>OUR CAPABILITIES</h4>
+                <div class="skill-list">
+
+                    <div class="skill-item">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>End-to-End Web Development Solutions</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fa-solid fa-object-group"></i>
+                        <span>UI/UX Design & Brand Identity</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Custom Website & Application Development</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fa-solid fa-server"></i>
+                        <span>Cloud Deployment & Hosting Management</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Website Security & Performance Optimization</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>SEO, Marketing & Growth Strategy</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h3>GET IN TOUCH</h3>
+        <p class="contact-subtitle">Have a project in mind? Xora Digital Agency team is here to provide reliable,
+            professional and
+            high-quality digital solutions. Share your requirements and our team will get back to you promptly..</p>
+
+        <div class="contact-content">
+            <div class="contact-form">
+                <form onsubmit="handleContactSubmit(); return false;">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Services</label>
+
+                        <div class="custom-select" id="customSelect">
+                            <div class="selected">
+                                <span class="selected-icon"></span>
+                                <span class="selected-text"><i class="fa-solid fa-square-check"></i>&nbsp; Select a
+                                    Service</span>
+                            </div>
+
+                            <ul class="options">
+                                <li data-value="Web Development"><i class="fa-solid fa-globe"></i>&nbsp; Web Development
+                                </li>
+                                <li data-value="Web Design"><i class="fa-solid fa-brush"></i>&nbsp; Web Design</li>
+                                <li data-value="Chatbot Integration"><i class="fa-solid fa-robot"></i>&nbsp; Chatbot
+                                    Integration</li>
+                                <li data-value="Website Redesign"><i class="fa-solid fa-arrow-rotate-left"></i>&nbsp;
+                                    Website Redesign</li>
+                                <li data-value="E-commerce Website"><i class="fa-solid fa-shop"></i>&nbsp; E-commerce
+                                    Website</li>
+                                <li data-value="Maintenance & Support"><i class="fa-solid fa-hammer"></i>&nbsp;
+                                    Maintenance & Support</li>
+                                <li data-value="SEO Optimization"><i
+                                        class="fa-solid fa-magnifying-glass-chart"></i>&nbsp; SEO Optimization</li>
+                                <li data-value="Hosting & Deployment"><i class="fa-solid fa-cloud-arrow-up"></i>&nbsp;
+                                    Hosting & Deployment</li>
+                                <li data-value="Custom Project Inquiry"><i
+                                        class="fa-solid fa-diagram-project"></i>&nbsp; Custom Project Inquiry</li>
+                            </ul>
+                        </div>
+
+                        <input type="hidden" id="subject" required>
+                    </div>
+
+
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h4>Email</h4>
+                    <p>aditya@xora.com</p>
+                </div>
+
+                <a href="https://wa.me/919241123164?text=Hello%20Xora%20Digital%20Agency,%20I%20want%20to%20know%20more%20about%20your%20services."
+                    class="contact-link" target="_blank">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <h4>Phone</h4>
+                        <span>+91 92411 23164</span>
+                    </div>
+                </a>
+
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4>Location</h4>
+                    <p>Valmikinagar, Bihar, India</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-door-open"></i>
+                    <h4>Open Time</h4>
+                    <p>Monday - Friday: 10:00 AM to 7:00PM (IST)
+                        <br>
+                        Saturday - Sunday: 12:00 PM to 6:00 PM (IST)
+                    </p>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/xora_digital321/" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/919241123164?text=Hello%20Xora%20Digital%20Agency,%20I%20want%20to%20know%20more%20about%20your%20services."
+                        class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2 class="logos"><img src="/images/logoxora.png" alt="Logo" srcset=""></h2>
+                    <p>Delivering innovative, reliable and high-quality digital solutions that help brands grow.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#about">About</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">Web Design</a></li>
+                            <li><a href="#services">E-commerce</a></li>
+                            <li><a href="#services">Maintenance</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Policies</h4>
+                        <ul>
+                            <li><a href="/frontend/privacy.html">Privacy</a></li>
+                            <li><a href="/frontend/refund.html">Refund</a></li>
+                            <li><a href="/frontend/cookie.html">Cookies</a></li>
+                            <li><a href="/frontend/term.html">Term & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <button id="scrollTopBtn">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Xora. All rights reserved. Professionally designed and developed by our expert team.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Chatbot Button -->
+    <div id="chatbot-button">
+        <img src="/images/logoxorra.png" alt="" srcset="">
+    </div>
+    <div id="chatbot-tooltip">
+        How can I help you?
+    </div>
+
+    <!-- Chatbot Window -->
+    <div id="chatbot-window">
+        <div id="chatbot-header">
+            <span class="chatbot-status">
+                <span class="online-dot"></span>
+                Xora AI Chat Assistant
+            </span>
+            <button id="chatbot-close">&times;</button>
+        </div>
+
+
+        <div id="chatbot-messages"></div>
+
+        <div id="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Ask something...">
+            <button id="emoji-btn"><i class="fa-regular fa-face-smile"></i></button>
+            <button id="chatbot-send"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+        <div id="emoji-box" class="hidden">
+            <span>😀</span> <span>😁</span> <span>😂</span> <span>🤣</span>
+            <span>😊</span> <span>😍</span> <span>😎</span> <span>🤖</span>
+            <span>🔥</span> <span>🎯</span> <span>👍</span> <span>👎</span>
+            <span>💡</span> <span>❓</span>
+        </div>
+
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

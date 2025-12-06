@@ -1,0 +1,93 @@
+ body {
+     background: #0f0f0f;
+     color: #fff;
+     font-family: "Segoe UI";
+     padding: 40px;
+ }
+
+ h1,
+ h2 {
+     color: #ff2b2b;
+ }
+
+ .section {
+     background: #151515;
+     padding: 20px;
+     margin-bottom: 25px;
+     border-radius: 10px;
+ }
+
+ ul {
+     padding-left: 25px;
+ }
+ a {
+    text-decoration: none;
+    color: #ff2b2b;
+}
+
+a:hover{
+    text-decoration: underline;
+
+}
+
+ /* --- PRELOADER SCREEN --- */
+ #preloader {
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: #000;
+     /* black background */
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     z-index: 999999999;
+ }
+
+ /* Loader animation */
+ .loader {
+     width: 50px;
+     height: 50px;
+     border: 5px solid #333;
+     border-top: 5px solid #ff2b2b;
+     /* Xora red color */
+     border-radius: 50%;
+     animation: spin 1s linear infinite;
+ }
+
+ /* Spin animation */
+ @keyframes spin {
+     0% {
+         transform: rotate(0deg);
+     }
+
+     100% {
+         transform: rotate(360deg);
+     }
+ }
+
+
+ /* Scrollbar width */
+ ::-webkit-scrollbar {
+     width: 10px;
+ }
+
+ /* Scrollbar Track (background) */
+ ::-webkit-scrollbar-track {
+     background: #111;
+     /* dark track */
+ }
+
+ /* Scrollbar Handle */
+ ::-webkit-scrollbar-thumb {
+     background: #ff0000;
+     /* RED color */
+     border-radius: 10px;
+ }
+
+ /* Hover Effect */
+ ::-webkit-scrollbar-thumb:hover {
+     background: #cc0000;
+     /* darker red */
+ }

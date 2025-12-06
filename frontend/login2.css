@@ -1,0 +1,350 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+     background-color: #0a0a0a;
+     min-height: 100vh;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 20px;
+ }
+
+ .container {
+     max-width: 1100px;
+     width: 100%;
+     background: #1a1a1a;
+     border-radius: 30px;
+     overflow: hidden;
+     display: flex;
+     box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8);
+ }
+
+ .left-section {
+     flex: 1;
+     padding: 50px;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     position: relative;
+     overflow: hidden;
+ }
+
+ .hero-image {
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     width: 110%;
+     height: 120%;
+     object-fit: cover;
+     border-radius: 20px;
+     opacity: 0.8;
+     z-index: 0;
+ }
+
+ .left-section::before {
+     content: '';
+     position: absolute;
+     top: -50%;
+     left: -50%;
+     width: 200%;
+     height: 200%;
+     background: radial-gradient(circle, rgba(220, 38, 38, 0.2) 0%, transparent 70%);
+     animation: rotate 20s linear infinite;
+ }
+
+ @keyframes rotate {
+     0% {
+         transform: rotate(0deg);
+     }
+
+     100% {
+         transform: rotate(360deg);
+     }
+ }
+
+ .logo-section {
+     position: relative;
+     z-index: 1;
+ }
+
+ .logo {
+     color: white;
+     font-size: 36px;
+     font-weight: bold;
+     letter-spacing: 3px;
+     margin-bottom: 30px;
+ }
+
+ .back-link {
+     color: rgba(255, 255, 255, 0.8);
+     text-decoration: none;
+     display: inline-flex;
+     align-items: center;
+     gap: 8px;
+     font-size: 14px;
+     transition: color 0.3s;
+ }
+
+ .back-link:hover {
+     color: white;
+ }
+
+ .hero-text {
+     text-align: center;
+     color: white;
+     position: relative;
+     z-index: 1;
+ }
+
+ .hero-text h2 {
+     font-size: 42px;
+     font-weight: bold;
+     margin-bottom: 10px;
+     line-height: 1.2;
+ }
+
+ .pagination-dots {
+     display: flex;
+     justify-content: center;
+     gap: 8px;
+     margin-top: 30px;
+ }
+
+ .dot {
+     width: 30px;
+     height: 4px;
+     background: rgba(255, 255, 255, 0.3);
+     border-radius: 2px;
+ }
+
+ .dot.active {
+     background: white;
+ }
+
+ .right-section {
+     flex: 1;
+     padding: 50px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+ }
+
+ .form-header h1 {
+     color: white;
+     font-size: 40px;
+     margin-bottom: 10px;
+ }
+
+ .form-header p {
+     color: #a0a0a0;
+     font-size: 14px;
+     margin-bottom: 30px;
+ }
+
+ .form-header a {
+     color: #dc2626;
+     text-decoration: none;
+     transition: color 0.3s;
+ }
+
+ .form-header a:hover {
+     color: #ef4444;
+ }
+
+ .form-group {
+     margin-bottom: 20px;
+ }
+
+ .name-group {
+     display: flex;
+     gap: 15px;
+ }
+
+ .name-group .form-group {
+     flex: 1;
+     margin-bottom: 0;
+ }
+
+ input[type="text"],
+ input[type="email"],
+ input[type="password"] {
+     width: 100%;
+     padding: 15px;
+     margin: 5px;
+     background: rgba(255, 255, 255, 0.05);
+     border: 1px solid rgba(197, 39, 39, 0.1);
+     border-radius: 12px;
+     color: white;
+     font-size: 15px;
+     transition: all 0.3s;
+ }
+
+ input:focus {
+     outline: none;
+     background: rgba(255, 255, 255, 0.08);
+     border-color: #ea6666;
+ }
+
+ input::placeholder {
+     color: #666;
+ }
+
+ .password-wrapper {
+     position: relative;
+ }
+
+ .toggle-password {
+     position: absolute;
+     right: 15px;
+     top: 50%;
+     transform: translateY(-50%);
+     background: none;
+     border: none;
+     color: #666;
+     cursor: pointer;
+     transition: color 0.3s;
+ }
+
+ .toggle-password:hover {
+     color: #999;
+ }
+
+ .checkbox-group {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     margin-bottom: 25px;
+ }
+
+ .checkbox-group input[type="checkbox"] {
+     width: 20px;
+     height: 20px;
+     cursor: pointer;
+ }
+
+ .checkbox-group label {
+     color: #a0a0a0;
+     font-size: 14px;
+ }
+
+ .checkbox-group a {
+     color: #dc2626;
+     text-decoration: none;
+ }
+
+ .submit-btn {
+     width: 100%;
+     padding: 15px;
+     background: linear-gradient(135deg, #dc2626 0%, #7f1d1d 100%);
+     border: none;
+     border-radius: 12px;
+     color: white;
+     font-size: 16px;
+     font-weight: 600;
+     cursor: pointer;
+     transition: transform 0.2s, box-shadow 0.2s;
+ }
+
+ .submit-btn:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 10px 20px rgba(220, 38, 38, 0.5);
+ }
+
+ .divider {
+     text-align: center;
+     color: #666;
+     margin: 25px 0;
+     font-size: 14px;
+ }
+
+ .social-buttons {
+     display: flex;
+     gap: 15px;
+ }
+
+ .social-btn {
+     flex: 1;
+     padding: 12px;
+     background: rgba(0, 0, 0, 0.4);
+     border: 1px solid rgba(94, 91, 91, 0.3);
+     border-radius: 12px;
+     color: white;
+     font-size: 14px;
+     cursor: pointer;
+     transition: all 0.3s;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 8px;
+ }
+
+ .social-btn:hover {
+     background: rgba(220, 38, 38, 0.2);
+     border-color: #dc2626;
+     box-shadow: 0 0 15px rgba(220, 38, 38, 0.3);
+ }
+
+ @media (max-width: 768px) {
+     .container {
+         flex-direction: column;
+     }
+
+     .left-section {
+         display: none;
+     }
+
+     .right-section {
+         padding: 30px;
+     }
+
+     .form-header h1 {
+         font-size: 32px;
+     }
+
+     .name-group {
+         flex-direction: column;
+     }
+ }
+
+ /* --- PRELOADER SCREEN --- */
+ #preloader {
+     position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: #000;
+     /* black background */
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     z-index: 999999999;
+ }
+
+ /* Loader animation */
+ .loader {
+     width: 50px;
+     height: 50px;
+     border: 5px solid #333;
+     border-top: 5px solid #ff2b2b;
+     /* Xora red color */
+     border-radius: 50%;
+     animation: spin 1s linear infinite;
+ }
+
+ /* Spin animation */
+ @keyframes spin {
+     0% {
+         transform: rotate(0deg);
+     }
+
+     100% {
+         transform: rotate(360deg);
+     }
+ }

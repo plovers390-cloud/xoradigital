@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an Account - Xora Digital Agency</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" type="image/png" href="/images/logoxorra.png">
+</head>
+<body>
+    <div id="preloader">
+    <div class="loader"></div>
+</div>
+    <div class="container">
+        <!-- Left Section -->
+        <div class="left-section">
+            <!-- Background Image - Yahan apni image ka URL daalein -->
+            <img src="/images/logogo.jpeg" 
+                 alt="Mountain landscape" 
+                 class="hero-image">
+            
+            <div class="logo-section">
+                <div class="logo">Xora Digital Agency</div>
+                <a href="/frontend/index.html" class="back-link">
+                    Back to website →
+                </a>
+            </div>
+
+            <div class="hero-text">
+                <h2>Transforming Ideas<br>Into Digital Success.</h2>
+                <div class="pagination-dots">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot active"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Section -->
+        <div class="right-section">
+            <div class="form-header">
+                <h1>Create an account</h1>
+                <p>Already have an account? <a href="/frontend/login2.html">Log in</a></p>
+            </div>
+
+            <form id="signupForm">
+                <div class="name-group">
+                    <div class="form-group">
+                        <input type="text" id="firstName" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="lastName" placeholder="Last name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+
+                <div class="form-group">
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                        <button type="button" class="toggle-password" onclick="togglePassword()">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="#">Terms & Conditions</a></label>
+                </div>
+
+                <button type="submit" class="submit-btn">Create account</button>
+
+                <div class="divider">Or register with</div>
+
+                <div class="social-buttons">
+                    <button type="button" class="social-btn" onclick="signInWithGoogle()">
+                        <i class="fa-brands fa-google"></i> Google
+                    </button>
+                    <button type="button" class="social-btn" onclick="signInWithApple()">
+                        <i class="fa-brands fa-apple"></i> Apple
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
